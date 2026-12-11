@@ -1,0 +1,2 @@
+# Automação
+Fluxo: consentimento → coleta → normalização → deduplicação → cálculo → revisão por exceção → relatório. Chave de origem + ID externo; guardar revisões, fuso e unidade. Sincronização incremental quando suportada; mostrar falha e última atualização. Apple Health exige caminho autorizado compatível com o dispositivo. Sem acesso, oferecer importação, nunca simular conexão. Aprovação rápida para porções ambíguas, correções e conflitos; agrupar dúvidas não urgentes.

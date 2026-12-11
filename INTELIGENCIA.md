@@ -1,0 +1,2 @@
+# Metodologia
+Alinhar sono pela data de despertar e ingestão pelo dia local; comparar jantar com noite subsequente. Usar somente pares válidos e dias com cobertura suficiente. Mostrar tamanho amostral, dispersão, efeito, incerteza e confundidores; correlação não prova causalidade. Separar energia ativa, basal e ingestão. Usar TBCA, TACO, USDA e rótulos; registrar fonte, porção, preparo e faixa plausível. Não inventar dados nem metas.

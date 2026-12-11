@@ -1,0 +1,2 @@
+# Como processar
+Leia PROMPT-MESTRE.md integralmente; depois AUTOMACOES.md, INTELIGENCIA.md, EXEMPLOS.md e DESIGN-GUIDE.pdf. Abra PROTOTIPO.html localmente e consulte REFERENCIAS. O protótipo é demonstrativo, sem integração, persistência ou dados reais além dos dois pesos e dose informados. Não publique dados pessoais. Implemente por etapas, valide capacidades e peça consentimento para fontes externas.
